@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Bistrot Noir — Restaurante | Conceito Visual Tex Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../demo-shared.css"/>
+<style>
+:root{--gold:#fb923c;--dark:#0d0600;--dark2:#150b02;--surface:rgba(255,255,255,.04);--border:rgba(251,146,60,.15);--text:#fff5eb;--text2:#a07050}
+body{background:var(--dark);color:var(--text);font-family:'Plus Jakarta Sans',sans-serif}
+::-webkit-scrollbar-track{background:var(--dark)}
+::-webkit-scrollbar-thumb{background:#fb923c}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(13,6,0,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:16px 0}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo-n{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--text)}
+.logo-n span{color:var(--gold)}
+.nav-links-d{display:flex;gap:28px;list-style:none}
+.nav-links-d a{font-size:.85rem;color:var(--text2);font-weight:500;transition:color .2s}
+.nav-links-d a:hover{color:var(--text)}
+.nav-btn-d{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;padding:9px 20px;border-radius:100px;font-size:.85rem;font-weight:600}
+
+.hero-d{min-height:94vh;display:flex;align-items:center;justify-content:center;padding:100px 24px 80px;position:relative;overflow:hidden;text-align:center}
+.hero-d::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center top,rgba(251,146,60,.12) 0%,transparent 60%);pointer-events:none}
+.badge-d{display:inline-flex;align-items:center;gap:7px;background:rgba(251,146,60,.1);border:1px solid rgba(251,146,60,.25);border-radius:100px;padding:6px 16px;font-size:.78rem;font-weight:600;color:var(--gold);margin-bottom:24px}
+h1.hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin-bottom:20px}
+.g-text{background:linear-gradient(135deg,#fff8f0 0%,#fb923c 60%,#fbbf24 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub-d{color:var(--text2);line-height:1.8;margin-bottom:36px;font-size:1.05rem;max-width:560px;margin-left:auto;margin-right:auto}
+.btns-d{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:40px}
+.btn-d{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:100px;font-size:.9rem;font-weight:600;transition:all .25s}
+.btn-primary-d{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;box-shadow:0 0 28px rgba(251,146,60,.35)}
+.btn-primary-d:hover{transform:translateY(-2px);box-shadow:0 0 44px rgba(251,146,60,.55)}
+.btn-sec-d{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.btn-sec-d:hover{border-color:var(--gold);transform:translateY(-2px);color:var(--gold)}
+.scroll-text{font-size:.75rem;color:var(--text2);letter-spacing:.12em;text-transform:uppercase}
+
+/* MENU SECTION */
+section.section-d{padding:80px 0}
+.section-inner{max-width:1100px;margin:0 auto;padding:0 24px}
+.section-head{text-align:center;margin-bottom:48px}
+.section-head h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:800;margin-bottom:12px}
+.section-head p{color:var(--text2);max-width:500px;margin:0 auto;font-size:.95rem;line-height:1.7}
+.menu-tabs{display:flex;justify-content:center;gap:8px;margin-bottom:36px;flex-wrap:wrap}
+.menu-tab{background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:8px 20px;font-size:.85rem;color:var(--text2);cursor:pointer;transition:all .25s}
+.menu-tab.active,.menu-tab:hover{background:rgba(251,146,60,.12);border-color:rgba(251,146,60,.35);color:var(--gold)}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.menu-item{display:flex;align-items:center;gap:16px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;transition:all .3s}
+.menu-item:hover{border-color:rgba(251,146,60,.35);transform:translateX(4px)}
+.menu-emoji{font-size:2rem;flex-shrink:0}
+.menu-info h4{font-size:1rem;font-weight:700;margin-bottom:4px}
+.menu-info p{font-size:.82rem;color:var(--text2);line-height:1.5}
+.menu-price{font-size:1.1rem;font-weight:800;color:var(--gold);margin-top:6px}
+
+/* RESERVA */
+.reserva-section{background:var(--dark2);padding:80px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.reserva-inner{max-width:700px;margin:0 auto;padding:0 24px;text-align:center}
+.reserva-inner h2{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;margin-bottom:12px}
+.reserva-inner p{color:var(--text2);margin-bottom:36px;line-height:1.7}
+.form-d{display:grid;gap:14px;text-align:left}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group label{display:block;font-size:.78rem;color:var(--text2);margin-bottom:6px;font-weight:500}
+.form-group input,.form-group select{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:10px;padding:12px 16px;color:var(--text);font-size:.9rem;font-family:inherit;transition:border-color .2s}
+.form-group input:focus,.form-group select:focus{outline:none;border-color:var(--gold)}
+.form-group select option{background:#150b02}
+.submit-btn{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;padding:14px;border-radius:10px;font-size:.95rem;font-weight:700;width:100%;transition:all .3s;box-shadow:0 0 24px rgba(251,146,60,.3)}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(251,146,60,.5)}
+
+.cta-demo{padding:80px 24px;text-align:center}
+.cta-demo h2{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;margin-bottom:12px}
+.cta-demo p{color:var(--text2);margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7}
+
+@media(max-width:768px){.menu-grid,.form-row{grid-template-columns:1fr}.nav-links-d{display:none}h1.hero-title{font-size:2.2rem}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo-n">Bistrot <span>Noir</span></div>
+    <ul class="nav-links-d">
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#reserva">Reserva</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+    </ul>
+    <a href="#reserva" class="nav-btn-d">Reservar mesa</a>
+  </div>
+</nav>
+
+<section class="hero-d">
+  <div>
+    <div class="badge-d">🍽️ Gastronomia premium desde 2018</div>
+    <h1 class="hero-title">Uma experiência<br/><span class="g-text">gastronômica única</span></h1>
+    <p class="hero-sub-d">Sabores autênticos, ambiente sofisticado e pratos assinados pelo Chef Marco Antônio. Uma experiência que vai muito além da comida.</p>
+    <div class="btns-d">
+      <a href="#reserva" class="btn-d btn-primary-d">🗓️ Reservar mesa</a>
+      <a href="#cardapio" class="btn-d btn-sec-d">Ver cardápio</a>
+    </div>
+    <div class="scroll-text">↓ Explore o cardápio</div>
+  </div>
+</section>
+
+<section class="section-d" id="cardapio">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Nosso <span class="g-text">Cardápio</span></h2>
+      <p>Pratos criados com ingredientes frescos e selecionados, inspirados na culinária francesa e italiana.</p>
+    </div>
+    <div class="menu-tabs">
+      <div class="menu-tab active">Entradas</div>
+      <div class="menu-tab">Principais</div>
+      <div class="menu-tab">Sobremesas</div>
+      <div class="menu-tab">Bebidas</div>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item"><div class="menu-emoji">🥗</div><div class="menu-info"><h4>Salada Caprese Premium</h4><p>Tomate orgânico, mozarela de búfala, manjericão fresco e azeite trufado</p><div class="menu-price">R$ 48,00</div></div></div>
+      <div class="menu-item"><div class="menu-emoji">🦪</div><div class="menu-info"><h4>Ostras Gratinadas</h4><p>Seis ostras frescas com manteiga de ervas, parmesão e limão siciliano</p><div class="menu-price">R$ 72,00</div></div></div>
+      <div class="menu-item"><div class="menu-emoji">🍲</div><div class="menu-info"><h4>Caldo de Cogumelos</h4><p>Caldo cremoso de funghi porcini com croutons artesanais e trufa negra</p><div class="menu-price">R$ 38,00</div></div></div>
+      <div class="menu-item"><div class="menu-emoji">🥩</div><div class="menu-info"><h4>Carpaccio de Filé Mignon</h4><p>Fatias finas com rúcula, parmesão, alcaparras e molho de mostarda antiga</p><div class="menu-price">R$ 64,00</div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="reserva-section" id="reserva">
+  <div class="reserva-inner">
+    <div style="display:inline-block;background:rgba(251,146,60,.1);border:1px solid rgba(251,146,60,.2);border-radius:100px;padding:5px 16px;font-size:.75rem;font-weight:600;color:#fb923c;margin-bottom:16px">Reservas online</div>
+    <h2>Reserve sua <span class="g-text">mesa</span></h2>
+    <p>Garanta sua experiência gastronômica. Confirmamos em até 1h pelo WhatsApp.</p>
+    <form class="form-d" onsubmit="return false">
+      <div class="form-row">
+        <div class="form-group"><label>Seu nome</label><input type="text" placeholder="João Silva"/></div>
+        <div class="form-group"><label>WhatsApp</label><input type="tel" placeholder="(11) 99999-9999"/></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Data</label><input type="date"/></div>
+        <div class="form-group"><label>Horário</label><select><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option></select></div>
+      </div>
+      <div class="form-group"><label>Número de pessoas</label><select><option>1 pessoa</option><option>2 pessoas</option><option>3 pessoas</option><option>4 pessoas</option><option>5+ pessoas</option></select></div>
+      <button type="button" class="submit-btn">Confirmar reserva pelo WhatsApp</button>
+    </form>
+  </div>
+</div>
+
+<div class="cta-demo">
+  <div style="display:inline-block;background:rgba(251,146,60,.1);border:1px solid rgba(251,146,60,.2);border-radius:100px;padding:5px 16px;font-size:.75rem;font-weight:600;color:#fb923c;margin-bottom:16px">✨ Conceito visual criado pela Tex Lab</div>
+  <h2>Gostou desse estilo?<br/><span class="g-text">Posso personalizar para sua empresa.</span></h2>
+  <p>Este é um conceito visual demonstrativo. Posso criar algo exclusivo para o seu restaurante.</p>
+  <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
+    <a href="https://wa.me/67984390638?text=Olá! Vi o conceito de Restaurante e quero um site parecido!" target="_blank" class="btn-d btn-primary-d">💬 Quero um site parecido</a>
+    <a href="../../index.html#vitrine" class="btn-d btn-sec-d">Ver outros estilos</a>
+  </div>
+</div>
+
+<div class="demo-banner">
+  <div class="demo-banner-text"><div class="demo-label">Conceito visual — Tex Lab</div><strong>Gostou desse estilo? Posso criar para sua empresa.</strong></div>
+  <div class="demo-banner-actions">
+    <a href="https://wa.me/67984390638?text=Olá! Vi o conceito de Restaurante e quero um site parecido!" target="_blank" class="demo-btn demo-btn-primary">💬 Quero um site parecido</a>
+    <a href="../../index.html" class="demo-btn demo-btn-secondary">← Voltar</a>
+  </div>
+</div>
+</body>
+</html>

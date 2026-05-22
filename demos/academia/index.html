@@ -1,0 +1,157 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Force Gym — Academia | Conceito Visual Tex Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../demo-shared.css"/>
+<style>
+:root{--red:#f87171;--dark:#0d0000;--dark2:#160000;--surface:rgba(255,255,255,.04);--border:rgba(248,113,113,.15);--text:#fff5f5;--text2:#786060}
+body{background:var(--dark);color:var(--text)}
+::-webkit-scrollbar-track{background:var(--dark)}
+::-webkit-scrollbar-thumb{background:#f87171}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(13,0,0,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:16px 0}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo-n{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:.08em;color:var(--text)}.logo-n span{color:var(--red)}
+.nav-links-d{display:flex;gap:28px;list-style:none}
+.nav-links-d a{font-size:.85rem;color:var(--text2);font-weight:500;transition:color .2s;text-transform:uppercase;letter-spacing:.06em}
+.nav-links-d a:hover{color:var(--text)}
+.nav-btn-d{background:linear-gradient(135deg,#f87171,#dc2626);color:#fff;padding:9px 22px;border-radius:4px;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+
+.hero-d{min-height:92vh;display:flex;align-items:center;padding:80px 0;position:relative;overflow:hidden}
+.hero-d::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(248,113,113,.1) 0%,transparent 60%);pointer-events:none}
+.hero-d-inner{max-width:1100px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.badge-d{display:inline-flex;align-items:center;gap:7px;background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.2);border-radius:4px;padding:6px 14px;font-size:.72rem;font-weight:700;color:var(--red);margin-bottom:20px;text-transform:uppercase;letter-spacing:.1em}
+h1.hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,6vw,5.5rem);line-height:1;letter-spacing:.02em;margin-bottom:20px}
+.g-text{color:var(--red)}
+.hero-sub-d{color:var(--text2);line-height:1.7;margin-bottom:32px;font-size:.95rem}
+.btns-d{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.btn-d{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;font-size:.88rem;font-weight:700;transition:all .25s;letter-spacing:.05em;text-transform:uppercase}
+.btn-primary-d{background:linear-gradient(135deg,#f87171,#dc2626);color:#fff;box-shadow:0 0 24px rgba(248,113,113,.25)}
+.btn-primary-d:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(248,113,113,.45)}
+.btn-sec-d{background:transparent;border:1px solid rgba(255,255,255,.15);color:var(--text)}
+.btn-sec-d:hover{border-color:var(--red);color:var(--red)}
+
+.gym-card{background:var(--dark2);border:1px solid var(--border);border-radius:12px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.plan-list{display:flex;flex-direction:column;gap:10px;margin-bottom:20px}
+.plan-item{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:8px;border:1px solid var(--border);transition:all .2s;cursor:pointer}
+.plan-item.featured{background:rgba(248,113,113,.08);border-color:rgba(248,113,113,.35)}
+.plan-item:hover{border-color:rgba(248,113,113,.4)}
+.plan-name{font-weight:700;font-size:.9rem}
+.plan-desc{font-size:.72rem;color:var(--text2);margin-top:2px}
+.plan-price{font-size:1.2rem;font-weight:800;color:var(--red)}
+.featured-badge{font-size:.65rem;background:rgba(248,113,113,.2);color:var(--red);padding:2px 8px;border-radius:100px;font-weight:700;margin-left:8px}
+.gym-cta-btn{background:linear-gradient(135deg,#f87171,#dc2626);color:#fff;padding:13px;border-radius:8px;font-size:.9rem;font-weight:700;width:100%;text-transform:uppercase;letter-spacing:.06em;transition:all .3s;box-shadow:0 0 20px rgba(248,113,113,.2)}
+.gym-cta-btn:hover{transform:translateY(-2px);box-shadow:0 0 36px rgba(248,113,113,.4)}
+
+section.section-d{padding:80px 0}
+.section-inner{max-width:1100px;margin:0 auto;padding:0 24px}
+.section-head{text-align:center;margin-bottom:48px}
+.section-head h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,4vw,3.5rem);letter-spacing:.04em;margin-bottom:12px}
+.section-head p{color:var(--text2);max-width:500px;margin:0 auto;font-size:.92rem;line-height:1.7}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card-d{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px;transition:all .3s}
+.card-d:hover{border-color:rgba(248,113,113,.35);transform:translateY(-4px)}
+.card-icon-d{font-size:1.8rem;margin-bottom:14px}
+.card-d h3{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;letter-spacing:.04em;margin-bottom:8px}
+.card-d p{font-size:.85rem;color:var(--text2);line-height:1.6}
+
+.cta-demo{padding:80px 24px;text-align:center}
+.cta-demo h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,4vw,3.5rem);letter-spacing:.04em;margin-bottom:12px}
+.cta-demo p{color:var(--text2);margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7}
+
+@media(max-width:768px){.hero-d-inner,.grid-3{grid-template-columns:1fr}.nav-links-d{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo-n">Force <span>Gym</span></div>
+    <ul class="nav-links-d">
+      <li><a href="#modalidades">Modalidades</a></li>
+      <li><a href="#planos">Planos</a></li>
+    </ul>
+    <a href="#planos" class="nav-btn-d">💪 Começar agora</a>
+  </div>
+</nav>
+
+<section class="hero-d">
+  <div class="hero-d-inner">
+    <div>
+      <div class="badge-d">💪 Academia premium</div>
+      <h1 class="hero-title">Transforme seu <span class="g-text">corpo</span> e sua vida</h1>
+      <p class="hero-sub-d">Equipamentos de última geração, instrutores especializados e um ambiente que vai te motivar a superar seus limites todos os dias.</p>
+      <div class="btns-d">
+        <a href="#planos" class="btn-d btn-primary-d">💪 Matricular agora</a>
+        <a href="#modalidades" class="btn-d btn-sec-d">Ver modalidades</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:6px 12px;font-size:.72rem;color:var(--text2);text-transform:uppercase;letter-spacing:.05em">✅ Sem taxa de matrícula</div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:6px 12px;font-size:.72rem;color:var(--text2);text-transform:uppercase;letter-spacing:.05em">✅ Avaliação física grátis</div>
+      </div>
+    </div>
+    <div id="planos">
+      <div class="gym-card">
+        <div style="font-size:.8rem;color:var(--text2);font-weight:500;margin-bottom:16px;text-transform:uppercase;letter-spacing:.08em">Escolha seu plano</div>
+        <div class="plan-list">
+          <div class="plan-item">
+            <div><div class="plan-name">Mensal</div><div class="plan-desc">Acesso completo</div></div>
+            <div class="plan-price">R$ 99</div>
+          </div>
+          <div class="plan-item featured">
+            <div><div class="plan-name">Trimestral<span class="featured-badge">Popular</span></div><div class="plan-desc">Economize 20%</div></div>
+            <div class="plan-price">R$ 79</div>
+          </div>
+          <div class="plan-item">
+            <div><div class="plan-name">Anual</div><div class="plan-desc">Melhor custo-benefício</div></div>
+            <div class="plan-price">R$ 59</div>
+          </div>
+        </div>
+        <button class="gym-cta-btn" onclick="matricularWhats()">💪 Matricular pelo WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-d" id="modalidades">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>NOSSAS <span style="color:var(--red)">MODALIDADES</span></h2>
+      <p>Mais de 20 modalidades para você encontrar a que mais combina com seu objetivo.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card-d"><div class="card-icon-d">🏋️</div><h3>MUSCULAÇÃO</h3><p>Equipamentos premium e personal trainers para maximizar seus resultados com segurança.</p></div>
+      <div class="card-d"><div class="card-icon-d">🥊</div><h3>BOXE / MMA</h3><p>Aulas de defesa pessoal, condicionamento e técnica com instrutores campeões.</p></div>
+      <div class="card-d"><div class="card-icon-d">🧘</div><h3>YOGA & PILATES</h3><p>Equilíbrio, flexibilidade e bem-estar em turmas exclusivas com professoras certificadas.</p></div>
+      <div class="card-d"><div class="card-icon-d">🚴</div><h3>SPINNING</h3><p>Aulas de bike indoor de alta intensidade com música ao vivo e instrutores motivadores.</p></div>
+      <div class="card-d"><div class="card-icon-d">🏊</div><h3>NATAÇÃO</h3><p>Piscina semiolímpica aquecida com aulas para todas as idades e níveis.</p></div>
+      <div class="card-d"><div class="card-icon-d">🎯</div><h3>CROSSFIT</h3><p>Treinos funcionais de alta intensidade para quem quer resultados rápidos e reais.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-demo">
+  <div style="display:inline-block;background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.2);border-radius:4px;padding:5px 16px;font-size:.72rem;font-weight:700;color:#f87171;margin-bottom:16px;text-transform:uppercase;letter-spacing:.08em">✨ Conceito visual — Tex Lab</div>
+  <h2>GOSTOU DESSE <span style="color:var(--red)">ESTILO?</span></h2>
+  <p>Este é um conceito visual demonstrativo. Posso criar algo exclusivo para a sua academia.</p>
+  <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
+    <a href="https://wa.me/67984390638?text=Olá! Vi o conceito de Academia e quero um site parecido!" target="_blank" class="btn-d btn-primary-d">💬 Quero um site parecido</a>
+    <a href="../../index.html#vitrine" class="btn-d btn-sec-d">Ver outros estilos</a>
+  </div>
+</div>
+
+<div class="demo-banner">
+  <div class="demo-banner-text"><div class="demo-label">Conceito visual — Tex Lab</div><strong>Gostou desse estilo? Posso criar para sua empresa.</strong></div>
+  <div class="demo-banner-actions">
+    <a href="https://wa.me/67984390638?text=Olá! Vi o conceito de Academia e quero um site parecido!" target="_blank" class="demo-btn demo-btn-primary">💬 Quero um site parecido</a>
+    <a href="../../index.html" class="demo-btn demo-btn-secondary">← Voltar</a>
+  </div>
+</div>
+
+<script>function matricularWhats(){window.open('https://wa.me/67984390638?text=Olá! Quero me matricular na Force Gym!','_blank')}</script>
+</body>
+</html>

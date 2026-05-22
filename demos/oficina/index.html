@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>AutoMaster — Oficina Mecânica | Conceito Visual Tex Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../demo-shared.css"/>
+<style>
+:root{--orange:#fb923c;--dark:#0d0800;--dark2:#160e00;--surface:rgba(255,255,255,.04);--border:rgba(251,146,60,.15);--text:#fff8f0;--text2:#78604a}
+body{background:var(--dark);color:var(--text)}
+::-webkit-scrollbar-track{background:var(--dark)}
+::-webkit-scrollbar-thumb{background:#fb923c}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(13,8,0,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:16px 0}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo-n{font-size:1.2rem;font-weight:800;color:var(--text)}.logo-n span{color:var(--orange)}
+.nav-links-d{display:flex;gap:28px;list-style:none}
+.nav-links-d a{font-size:.85rem;color:var(--text2);font-weight:500;transition:color .2s}
+.nav-links-d a:hover{color:var(--text)}
+.nav-btn-d{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;padding:9px 20px;border-radius:8px;font-size:.85rem;font-weight:700}
+
+.hero-d{min-height:90vh;display:flex;align-items:center;padding:80px 0;position:relative;overflow:hidden}
+.hero-d::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,rgba(251,146,60,.1) 0%,transparent 60%);pointer-events:none}
+.hero-d-inner{max-width:1100px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.badge-d{display:inline-flex;align-items:center;gap:7px;background:rgba(251,146,60,.1);border:1px solid rgba(251,146,60,.2);border-radius:100px;padding:6px 14px;font-size:.75rem;font-weight:600;color:var(--orange);margin-bottom:20px}
+h1.hero-title{font-size:clamp(2rem,4vw,3.2rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin-bottom:20px}
+.g-text{background:linear-gradient(135deg,#fff 0%,#fb923c 60%,#fbbf24 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub-d{color:var(--text2);line-height:1.7;margin-bottom:32px;font-size:.95rem;max-width:440px}
+.btns-d{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.btn-d{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:8px;font-size:.9rem;font-weight:600;transition:all .25s}
+.btn-primary-d{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;box-shadow:0 0 24px rgba(251,146,60,.3)}
+.btn-primary-d:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(251,146,60,.5)}
+.btn-sec-d{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.btn-sec-d:hover{border-color:var(--orange);color:var(--orange)}
+
+.orcamento-card{background:var(--dark2);border:1px solid var(--border);border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.orcamento-card h3{font-size:1rem;font-weight:700;margin-bottom:20px}
+.form-d{display:grid;gap:12px}
+.form-group label{display:block;font-size:.75rem;color:var(--text2);margin-bottom:5px;font-weight:500}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:8px;padding:10px 14px;color:var(--text);font-size:.88rem;font-family:inherit;transition:border-color .2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--orange)}
+.form-group select option{background:#160e00}
+.form-group textarea{resize:none;height:80px}
+.submit-btn{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;padding:12px;border-radius:8px;font-size:.9rem;font-weight:700;width:100%;transition:all .3s}
+.submit-btn:hover{transform:translateY(-2px)}
+
+section.section-d{padding:80px 0}
+.section-inner{max-width:1100px;margin:0 auto;padding:0 24px}
+.section-head{text-align:center;margin-bottom:48px}
+.section-head h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800;margin-bottom:12px;letter-spacing:-.02em}
+.section-head p{color:var(--text2);max-width:500px;margin:0 auto;font-size:.92rem;line-height:1.7}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card-d{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px;transition:all .3s}
+.card-d:hover{border-color:rgba(251,146,60,.35);transform:translateY(-4px)}
+.card-icon-d{font-size:1.8rem;margin-bottom:14px}
+.card-d h3{font-size:1rem;font-weight:700;margin-bottom:8px}
+.card-d p{font-size:.85rem;color:var(--text2);line-height:1.6}
+
+.cta-demo{padding:80px 24px;text-align:center;background:var(--dark2);border-top:1px solid var(--border)}
+.cta-demo h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;margin-bottom:12px}
+.cta-demo p{color:var(--text2);margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7}
+
+@media(max-width:768px){.hero-d-inner,.grid-3{grid-template-columns:1fr}.nav-links-d{display:none}h1.hero-title{font-size:1.8rem}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo-n">Auto<span>Master</span></div>
+    <ul class="nav-links-d">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#orcamento">Orçamento</a></li>
+    </ul>
+    <a href="#orcamento" class="nav-btn-d">🔧 Pedir orçamento</a>
+  </div>
+</nav>
+
+<section class="hero-d">
+  <div class="hero-d-inner">
+    <div>
+      <div class="badge-d">🔧 Oficina especializada</div>
+      <h1 class="hero-title">Seu carro nas mãos de <span class="g-text">especialistas</span></h1>
+      <p class="hero-sub-d">Diagnóstico computadorizado, peças originais e técnicos certificados. Seu veículo recebe o melhor cuidado com transparência e agilidade.</p>
+      <div class="btns-d">
+        <a href="#orcamento" class="btn-d btn-primary-d">🔧 Solicitar orçamento</a>
+        <a href="#servicos" class="btn-d btn-sec-d">Ver serviços</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:6px 12px;font-size:.75rem;color:var(--text2)">✅ Diagnóstico gratuito</div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:6px 12px;font-size:.75rem;color:var(--text2)">✅ Peças originais</div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:6px 12px;font-size:.75rem;color:var(--text2)">✅ Garantia no serviço</div>
+      </div>
+    </div>
+    <div id="orcamento">
+      <div class="orcamento-card">
+        <h3>🔧 Solicitar orçamento grátis</h3>
+        <form class="form-d" onsubmit="return false">
+          <div class="form-group"><label>Seu nome</label><input type="text" placeholder="João Silva"/></div>
+          <div class="form-group"><label>WhatsApp</label><input type="tel" placeholder="(11) 99999-9999"/></div>
+          <div class="form-group"><label>Veículo</label><input type="text" placeholder="Ex: Honda Civic 2020"/></div>
+          <div class="form-group"><label>Serviço necessário</label><select><option>Diagnóstico geral</option><option>Troca de óleo</option><option>Revisão completa</option><option>Freios</option><option>Suspensão</option><option>Motor</option><option>Elétrica</option></select></div>
+          <button type="button" class="submit-btn" onclick="window.open('https://wa.me/67984390638?text=Olá! Preciso de um orçamento para meu veículo.','_blank')">Enviar pelo WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-d" id="servicos">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Nossos <span class="g-text">serviços</span></h2>
+      <p>Trabalhamos com todas as marcas e modelos, com agilidade e qualidade garantida.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card-d"><div class="card-icon-d">🔍</div><h3>Diagnóstico Eletrônico</h3><p>Diagnóstico computadorizado preciso para identificar qualquer problema no seu veículo.</p></div>
+      <div class="card-d"><div class="card-icon-d">🛢️</div><h3>Troca de Óleo e Filtros</h3><p>Lubrificantes de alta qualidade e filtros originais para prolongar a vida do motor.</p></div>
+      <div class="card-d"><div class="card-icon-d">🛑</div><h3>Sistema de Freios</h3><p>Pastilhas, discos e fluido de freio revisados para sua total segurança nas estradas.</p></div>
+      <div class="card-d"><div class="card-icon-d">⚡</div><h3>Elétrica Automotiva</h3><p>Instalação e reparo de sistemas elétricos, injeção eletrônica e central multimídia.</p></div>
+      <div class="card-d"><div class="card-icon-d">🔩</div><h3>Suspensão e Direção</h3><p>Amortecedores, buchas e alinhamento para uma condução confortável e segura.</p></div>
+      <div class="card-d"><div class="card-icon-d">📋</div><h3>Revisão Completa</h3><p>Revisão de fábrica seguindo o manual do fabricante, com laudo técnico detalhado.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-demo">
+  <div style="display:inline-block;background:rgba(251,146,60,.1);border:1px solid rgba(251,146,60,.2);border-radius:100px;padding:5px 16px;font-size:.75rem;font-weight:600;color:#fb923c;margin-bottom:16px">✨ Conceito visual criado pela Tex Lab</div>
+  <h2>Gostou desse estilo?<br/><span class="g-text">Posso criar para sua oficina.</span></h2>
+  <p>Este é um conceito visual demonstrativo. Posso criar algo exclusivo para o seu negócio.</p>
+  <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:0">
+    <a href="https://wa.me/67984390638?text=Olá! Vi o conceito de Oficina e quero um site parecido!" target="_blank" class="btn-d btn-primary-d">💬 Quero um site parecido</a>
+    <a href="../../index.html#vitrine" class="btn-d btn-sec-d">Ver outros estilos</a>
+  </div>
+</div>
+
+<div class="demo-banner">
+  <div class="demo-banner-text"><div class="demo-label">Conceito visual — Tex Lab</div><strong>Gostou desse estilo? Posso criar para sua empresa.</strong></div>
+  <div class="demo-banner-actions">
+    <a href="https://wa.me/67984390638?text=Olá! Vi o conceito de Oficina e quero um site parecido!" target="_blank" class="demo-btn demo-btn-primary">💬 Quero um site parecido</a>
+    <a href="../../index.html" class="demo-btn demo-btn-secondary">← Voltar</a>
+  </div>
+</div>
+</body>
+</html>

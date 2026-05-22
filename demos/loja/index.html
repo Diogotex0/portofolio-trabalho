@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Luxé Store — Loja Moderna | Conceito Visual Tex Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../demo-shared.css"/>
+<style>
+:root{--purple:#c084fc;--dark:#0a0514;--dark2:#0f0820;--surface:rgba(255,255,255,.04);--border:rgba(192,132,252,.15);--text:#f8f0ff;--text2:#7060a0}
+body{background:var(--dark);color:var(--text)}
+::-webkit-scrollbar-track{background:var(--dark)}
+::-webkit-scrollbar-thumb{background:#c084fc}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(10,5,20,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:16px 0}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo-n{font-size:1.3rem;font-weight:800;color:var(--text)}.logo-n span{color:var(--purple)}
+.nav-search{flex:1;max-width:340px;background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:8px 16px;display:flex;align-items:center;gap:8px}
+.nav-search input{background:none;border:none;outline:none;color:var(--text);font-size:.85rem;font-family:inherit;width:100%}
+.nav-search input::placeholder{color:var(--text2)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.nav-icon-btn{width:36px;height:36px;background:var(--surface);border:1px solid var(--border);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.9rem;cursor:pointer;transition:all .2s}
+.nav-icon-btn:hover{border-color:var(--purple)}
+.nav-btn-d{background:linear-gradient(135deg,#c084fc,#9333ea);color:#fff;padding:9px 20px;border-radius:100px;font-size:.85rem;font-weight:600}
+
+.hero-d{min-height:85vh;display:flex;align-items:center;padding:100px 24px;position:relative;overflow:hidden;text-align:center}
+.hero-d::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(192,132,252,.1) 0%,transparent 60%);pointer-events:none}
+.badge-d{display:inline-flex;align-items:center;gap:7px;background:rgba(192,132,252,.1);border:1px solid rgba(192,132,252,.25);border-radius:100px;padding:6px 16px;font-size:.78rem;font-weight:600;color:var(--purple);margin-bottom:24px}
+h1.hero-title{font-size:clamp(2.2rem,5vw,4rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin-bottom:20px;max-width:700px;margin-left:auto;margin-right:auto}
+.g-text{background:linear-gradient(135deg,#fff 0%,#c084fc 50%,#e879f9 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub-d{color:var(--text2);line-height:1.7;margin-bottom:36px;font-size:1rem;max-width:540px;margin-left:auto;margin-right:auto}
+.btns-d{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:40px}
+.btn-d{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:100px;font-size:.9rem;font-weight:600;transition:all .25s}
+.btn-primary-d{background:linear-gradient(135deg,#c084fc,#9333ea);color:#fff;box-shadow:0 0 28px rgba(192,132,252,.3)}
+.btn-primary-d:hover{transform:translateY(-2px);box-shadow:0 0 44px rgba(192,132,252,.5)}
+.btn-sec-d{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.btn-sec-d:hover{border-color:var(--purple);color:var(--purple)}
+
+/* PROMO BADGES */
+.promo-badges{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.promo-badge{background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:6px 14px;font-size:.78rem;color:var(--text2)}
+
+/* PRODUTOS */
+section.section-d{padding:80px 0}
+.section-inner{max-width:1200px;margin:0 auto;padding:0 24px}
+.section-head{text-align:center;margin-bottom:48px}
+.section-head h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800;margin-bottom:12px;letter-spacing:-.02em}
+.section-head p{color:var(--text2);max-width:500px;margin:0 auto;font-size:.92rem;line-height:1.7}
+.produtos-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.produto-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .3s;cursor:pointer}
+.produto-card:hover{border-color:rgba(192,132,252,.35);transform:translateY(-6px);box-shadow:0 16px 50px rgba(0,0,0,.3),0 0 30px rgba(192,132,252,.08)}
+.produto-img{height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;position:relative;overflow:hidden}
+.produto-tag{position:absolute;top:10px;left:10px;font-size:.65rem;font-weight:700;padding:3px 9px;border-radius:100px;background:rgba(192,132,252,.2);color:var(--purple);border:1px solid rgba(192,132,252,.3)}
+.produto-tag.sale{background:rgba(248,113,113,.2);color:#f87171;border-color:rgba(248,113,113,.3)}
+.produto-body{padding:16px}
+.produto-cat{font-size:.7rem;color:var(--text2);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+.produto-body h4{font-size:.92rem;font-weight:700;margin-bottom:8px}
+.produto-price{display:flex;align-items:baseline;gap:8px}
+.price-new{font-size:1.1rem;font-weight:800;color:var(--purple)}
+.price-old{font-size:.8rem;color:var(--text2);text-decoration:line-through}
+.add-btn{display:block;width:100%;margin-top:12px;background:rgba(192,132,252,.1);border:1px solid rgba(192,132,252,.2);border-radius:8px;padding:8px;font-size:.8rem;font-weight:600;color:var(--purple);text-align:center;transition:all .2s;cursor:pointer}
+.add-btn:hover{background:rgba(192,132,252,.2)}
+
+.cta-demo{padding:80px 24px;text-align:center;background:var(--dark2);border-top:1px solid var(--border)}
+.cta-demo h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800;margin-bottom:12px}
+.cta-demo p{color:var(--text2);margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7}
+
+@media(max-width:900px){.produtos-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.nav-search{display:none}.nav-links-d{display:none}.produtos-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.produtos-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo-n">Luxé <span>Store</span></div>
+    <div class="nav-search">
+      <span>🔍</span>
+      <input type="text" placeholder="Buscar produtos..."/>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-icon-btn">❤️</div>
+      <div class="nav-icon-btn">🛒</div>
+      <a href="#produtos" class="nav-btn-d">Ver ofertas</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-d">
+  <div>
+    <div class="badge-d">🛍️ Coleção nova chegou</div>
+    <h1 class="hero-title">Produtos premium com <span class="g-text">entrega rápida</span></h1>
+    <p class="hero-sub-d">Curadoria exclusiva de produtos de qualidade superior. Frete grátis acima de R$ 199 e até 12x sem juros em todos os pedidos.</p>
+    <div class="btns-d">
+      <a href="#produtos" class="btn-d btn-primary-d">🛍️ Ver coleção</a>
+      <a href="https://wa.me/67984390638" target="_blank" class="btn-d btn-sec-d">Falar com atendente</a>
+    </div>
+    <div class="promo-badges">
+      <div class="promo-badge">🚚 Frete grátis acima de R$ 199</div>
+      <div class="promo-badge">💳 12x sem juros</div>
+      <div class="promo-badge">🔄 30 dias para troca</div>
+    </div>
+  </div>
+</section>
+
+<section class="section-d" id="produtos">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Produtos em <span class="g-text">destaque</span></h2>
+      <p>Seleção especial com os produtos mais procurados e melhores avaliações dos clientes.</p>
+    </div>
+    <div class="produtos-grid">
+      <div class="produto-card">
+        <div class="produto-img" style="background:linear-gradient(135deg,#1a0a2e,#3b0f6e)">👜<div class="produto-tag">Novo</div></div>
+        <div class="produto-body"><div class="produto-cat">Bolsas</div><h4>Bolsa Couro Premium</h4><div class="produto-price"><span class="price-new">R$ 289</span><span class="price-old">R$ 399</span></div><button class="add-btn">+ Adicionar ao carrinho</button></div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img" style="background:linear-gradient(135deg,#2a0a1e,#6b1060)">⌚<div class="produto-tag sale">-30%</div></div>
+        <div class="produto-body"><div class="produto-cat">Relógios</div><h4>Relógio Minimalista</h4><div class="produto-price"><span class="price-new">R$ 459</span><span class="price-old">R$ 659</span></div><button class="add-btn">+ Adicionar ao carrinho</button></div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img" style="background:linear-gradient(135deg,#1a0f2e,#4c1d95)">🕶️<div class="produto-tag">Popular</div></div>
+        <div class="produto-body"><div class="produto-cat">Acessórios</div><h4>Óculos de Sol Premium</h4><div class="produto-price"><span class="price-new">R$ 198</span></div><button class="add-btn">+ Adicionar ao carrinho</button></div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img" style="background:linear-gradient(135deg,#0a0f1e,#1e1b4b)">💍<div class="produto-tag sale">-20%</div></div>
+        <div class="produto-body"><div class="produto-cat">Joias</div><h4>Colar Banhado a Ouro</h4><div class="produto-price"><span class="price-new">R$ 159</span><span class="price-old">R$ 199</span></div><button class="add-btn">+ Adicionar ao carrinho</button></div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img" style="background:linear-gradient(135deg,#1e0a2e,#5b21b6)">🧴<div class="produto-tag">Novo</div></div>
+        <div class="produto-body"><div class="produto-cat">Cosméticos</div><h4>Kit Skincare Luxury</h4><div class="produto-price"><span class="price-new">R$ 349</span></div><button class="add-btn">+ Adicionar ao carrinho</button></div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img" style="background:linear-gradient(135deg,#0d0520,#4a044e)">👟<div class="produto-tag sale">-15%</div></div>
+        <div class="produto-body"><div class="produto-cat">Calçados</div><h4>Tênis Exclusivo</h4><div class="produto-price"><span class="price-new">R$ 419</span><span class="price-old">R$ 499</span></div><button class="add-btn">+ Adicionar ao carrinho</button></div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img" style="background:linear-gradient(135deg,#1a052e,#6b21a8)">🎒<div class="produto-tag">Limitado</div></div>
+        <div class="produto-body"><div class="produto-cat">Mochilas</div><h4>Mochila Urban Premium</h4><div class="produto-price"><span class="price-new">R$ 279</span></div><button class="add-btn">+ Adicionar ao carrinho</button></div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img" style="background:linear-gradient(135deg,#12052e,#581c87)">🧣<div class="produto-tag sale">-25%</div></div>
+        <div class="produto-body"><div class="produto-cat">Vestuário</div><h4>Cachecol Cashmere</h4><div class="produto-price"><span class="price-new">R$ 149</span><span class="price-old">R$ 199</span></div><button class="add-btn">+ Adicionar ao carrinho</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-demo">
+  <div style="display:inline-block;background:rgba(192,132,252,.1);border:1px solid rgba(192,132,252,.2);border-radius:100px;padding:5px 16px;font-size:.75rem;font-weight:600;color:#c084fc;margin-bottom:16px">✨ Conceito visual criado pela Tex Lab</div>
+  <h2>Gostou desse estilo?<br/><span class="g-text">Posso criar para sua loja.</span></h2>
+  <p>Este é um conceito visual demonstrativo. Posso criar um e-commerce ou catálogo exclusivo para o seu negócio.</p>
+  <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px">
+    <a href="https://wa.me/67984390638?text=Olá! Vi o conceito de Loja Moderna e quero um site parecido!" target="_blank" class="btn-d btn-primary-d">💬 Quero um site parecido</a>
+    <a href="../../index.html#vitrine" class="btn-d btn-sec-d">Ver outros estilos</a>
+  </div>
+</div>
+
+<div class="demo-banner">
+  <div class="demo-banner-text"><div class="demo-label">Conceito visual — Tex Lab</div><strong>Gostou desse estilo? Posso criar para sua empresa.</strong></div>
+  <div class="demo-banner-actions">
+    <a href="https://wa.me/67984390638?text=Olá! Vi o conceito de Loja Moderna e quero um site parecido!" target="_blank" class="demo-btn demo-btn-primary">💬 Quero um site parecido</a>
+    <a href="../../index.html" class="demo-btn demo-btn-secondary">← Voltar</a>
+  </div>
+</div>
+</body>
+</html>
